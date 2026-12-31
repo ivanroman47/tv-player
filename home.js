@@ -1,5 +1,6 @@
 'use strict';
 // Home page, library sidebar, DJ, daily mixes and the big now-playing view.
+{const f=api;api=async(m,p,b)=>{const j=await f(m,p,b);if(p.startsWith('/me/playlists'))for(const x of j.items||[])if(x&&!(x.name||'').trim())x.name='Untitled playlist';return j}}
 const DJ='spotify:playlist:37i9dQZF1EYkqdzj48dyYq',svg=d=>{const p=el('i','pic mark');p.innerHTML='<svg viewBox="0 0 24 24"><path d="'+d+'"/></svg>';return p};
 const WAVE='M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4',SUN='M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19';
 async function mix(){const got=await Promise.allSettled(['/me/tracks?limit=50','/me/player/recently-played?limit=50'].map(p=>api('GET',p)));
