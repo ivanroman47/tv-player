@@ -1,0 +1,8 @@
+*{box-sizing:border-box;margin:0}html,body{width:1280px;height:720px;overflow:hidden;background:#101312;color:#f2f5f3;font:22px/1.3 "Noto Sans",Roboto,Arial,sans-serif}
+#now{display:flex;gap:40px;padding:44px 48px 0;height:384px}#art{width:320px;height:320px;background:#26302b;border-radius:6px;flex:none}#now>div{flex:1;min-width:0}
+#from{color:#9fb0a6;font-size:19px}h1{font-size:44px;line-height:1.12;margin:8px 0;max-height:2.24em;overflow:hidden}#artist{font-size:26px;color:#c6d2ca;min-height:34px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar{height:8px;background:#34403a;border-radius:4px;margin:22px 0;overflow:hidden}#fill{display:block;height:100%;width:100%;background:#1db954;transform-origin:0 0;transform:scaleX(0)}
+button{font-family:inherit;font-size:22px;font-weight:600;line-height:1.2;color:inherit;background:#26302b;border:4px solid transparent;border-radius:8px;outline:0}#controls button{padding:14px 26px;margin-right:14px}button:focus{border-color:#fff;background:#3a4a41}
+h2{font-size:24px;padding:0 48px;margin-bottom:12px}#lists{white-space:nowrap;padding:0 48px;overflow:hidden}#lists button{width:176px;padding:8px;margin-right:16px;text-align:left;vertical-align:top}
+#lists img{width:152px;height:152px;display:block;background:#1a211e;border-radius:4px}#lists span{display:block;margin-top:8px;font-size:18px;overflow:hidden;text-overflow:ellipsis}
+#msg{position:absolute;left:48px;right:48px;bottom:16px;font-size:20px;color:#ffd27a}
